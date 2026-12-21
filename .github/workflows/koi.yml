@@ -25,6 +25,17 @@ jobs:
           body: aquarium
           output-dir: koi
 
+      - name: Enlarge koi fish slightly
+        shell: bash
+        run: |
+          python3 -c '
+          import re, pathlib
+          p = pathlib.Path("koi/aquarium.svg")
+          s = p.read_text()
+          s = re.sub(r"<g transform=\"scale\(([0-9.]+)\)\">", lambda m: f"<g transform=\"scale({min(1.8, float(m.group(1)) * 2.26):.3f})\">", s)
+          p.write_text(s)
+          '
+
       - name: Commit & Push Changes
         shell: bash
         run: |
