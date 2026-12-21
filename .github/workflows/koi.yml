@@ -1,4 +1,4 @@
-name: Koi
+name: Koi Aquarium
 
 on:
   schedule:
@@ -14,28 +14,26 @@ permissions:
 concurrency: koi
 
 jobs:
-  koi:
+  aquarium:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate Git Koi
-        uses: yalongwastaken/git-koi@v1
+      - name: Generate Koi Aquarium
+        uses: reginaldalfret/git-koi-aquarium@v1
         with:
-          body: white
-          size: 768x256
-          scale: "2"
+          body: aquarium
           output-dir: koi
 
-      - name: Commit the koi if it changed
+      - name: Commit & Push Changes
         shell: bash
         run: |
           git add koi/
           if git diff --cached --quiet; then
-            echo "The koi is unchanged; nothing to commit."
+            echo "The aquarium is unchanged; nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --quiet --message "koi: draw the day's koi"
+          git commit --quiet --message "koi: update aquarium [skip ci]"
           git push --quiet

@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="koi/koi.gif" width="100%" alt="GitHub Koi" />
+  <img src="koi/aquarium.svg" width="480" alt="GitHub Koi Aquarium" />
 </p>
