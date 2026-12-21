@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - .github/workflows/koi.yml
+      - .github/scripts/generate_cards.py
 
 permissions:
   contents: write
@@ -29,15 +30,22 @@ jobs:
         shell: bash
         run: python3 .github/scripts/fix_aquarium.py
 
+      - name: Generate Profile Stats & Languages Cards
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/generate_cards.py
+
       - name: Commit & Push Changes
         shell: bash
         run: |
           git add koi/
           if git diff --cached --quiet; then
-            echo "The aquarium is unchanged; nothing to commit."
+            echo "Profile assets unchanged; nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --quiet --message "koi: update aquarium [skip ci]"
+          git commit --quiet --message "koi: update aquarium and stats [skip ci]"
           git push --quiet
