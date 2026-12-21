@@ -51,9 +51,9 @@ def build_svg(
         top_langs = [("Java", 48), ("Python", 33), ("C", 19)]
         total_bytes = 100
 
-    serif_font = "Georgia, 'Times New Roman', Charter, 'Bitstream Charter', serif"
-    sans_font = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
     mono_font = "Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace"
+    title_font = mono_font
+    body_font = mono_font
 
     stack_line = "   \u00b7   ".join(html.escape(item) for item in TECH_STACK)
 
@@ -72,8 +72,8 @@ def build_svg(
         y = 148 + idx * stat_step
         stat_rows.append(
             f'  <g transform="translate(44, {y})">\n'
-            f'    <text x="0" y="0" font-family="{sans_font}" font-size="13" fill="#94a3b8">{html.escape(label)}</text>\n'
-            f'    <line x1="135" y1="-4" x2="365" y2="-4" stroke="#1e3a5f" stroke-width="1" stroke-dasharray="2 5"/>\n'
+            f'    <text x="0" y="0" font-family="{body_font}" font-size="13" fill="#94a3b8">{html.escape(label)}</text>\n'
+            f'    <line x1="142" y1="-4" x2="365" y2="-4" stroke="#1e3a5f" stroke-width="1" stroke-dasharray="2 5"/>\n'
             f'    <text x="396" y="0" text-anchor="end" font-family="{mono_font}" font-size="13.5" fill="#e2e8f0">{value}</text>\n'
             f"  </g>"
         )
@@ -88,7 +88,7 @@ def build_svg(
         col = POND_BAR_PALETTE[idx % len(POND_BAR_PALETTE)]
         lang_rows.append(
             f'  <g transform="translate(536, {y})">\n'
-            f'    <text x="0" y="0" font-family="{sans_font}" font-size="13" fill="#cbd5e1">{html.escape(name)}</text>\n'
+            f'    <text x="0" y="0" font-family="{body_font}" font-size="13" fill="#cbd5e1">{html.escape(name)}</text>\n'
             f'    <rect x="92" y="-7" width="{bar_max_w:.0f}" height="4" rx="2" fill="#0c213b"/>\n'
             f'    <rect x="92" y="-7" width="{w:.1f}" height="4" rx="2" fill="{col}" opacity="0.88"/>\n'
             f'    <text x="416" y="0" text-anchor="end" font-family="{mono_font}" font-size="12.5" fill="#94a3b8">{pct:.1f}%</text>\n'
@@ -143,9 +143,9 @@ def build_svg(
       fill="#235c37" stroke="#3b9657" stroke-width="1"/>
   </g>
 
-  <!-- Literary serif header & understated stack strip -->
-  <text x="500" y="42" text-anchor="middle" font-family="{serif_font}" font-weight="400" font-size="25" letter-spacing="0.4" fill="#f1f5f9">Jan Siger</text>
-  <text x="500" y="65" text-anchor="middle" font-family="{serif_font}" font-style="italic" font-size="13.5" fill="#94a3b8">Computer Science student at Lodz University of Technology</text>
+  <!-- Raw monospace header & understated stack strip -->
+  <text x="500" y="42" text-anchor="middle" font-family="{title_font}" font-weight="400" font-size="25" letter-spacing="0.4" fill="#f1f5f9">Jan Siger</text>
+  <text x="500" y="65" text-anchor="middle" font-family="{title_font}" font-style="italic" font-size="13.5" fill="#94a3b8">Computer Science student at Lodz University of Technology</text>
   <text x="500" y="91" text-anchor="middle" font-family="{mono_font}" font-size="11.5" letter-spacing="0.8" fill="#5eead4" opacity="0.85">{stack_line}</text>
 
   <!-- Ledger hairlines -->
@@ -153,8 +153,8 @@ def build_svg(
   <line x1="488" y1="122" x2="488" y2="246" stroke="#1e3a5f" stroke-opacity="0.5" stroke-width="1"/>
 
   <!-- Column headers -->
-  <text x="44" y="124" font-family="{sans_font}" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#64748b">ACTIVITY LEDGER</text>
-  <text x="536" y="124" font-family="{sans_font}" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#64748b">LANGUAGES</text>
+  <text x="44" y="124" font-family="{body_font}" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#64748b">ACTIVITY LEDGER</text>
+  <text x="536" y="124" font-family="{body_font}" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#64748b">LANGUAGES</text>
 
   <!-- Left column: dot-leader stats -->
 {stat_block}
@@ -204,7 +204,7 @@ def main() -> None:
     out_dir = pathlib.Path("koi")
     out_dir.mkdir(parents=True, exist_ok=True)
     svg = build_svg(stars, commits, prs, issues, repo_count, sorted_langs)
-    (out_dir / "pond-ledger.svg").write_text(svg, encoding="utf-8")
+    (out_dir / "pond-ledger-mono.svg").write_text(svg, encoding="utf-8")
 
 
 if __name__ == "__main__":
