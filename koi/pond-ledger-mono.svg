@@ -60,12 +60,12 @@
   <g transform="translate(44, 148)">
     <text x="0" y="0" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" fill="#94a3b8">Public Repos</text>
     <line x1="142" y1="-4" x2="365" y2="-4" stroke="#1e3a5f" stroke-width="1" stroke-dasharray="2 5"/>
-    <text x="396" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13.5" fill="#e2e8f0">7</text>
+    <text x="396" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13.5" fill="#e2e8f0">9</text>
   </g>
   <g transform="translate(44, 175)">
     <text x="0" y="0" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" fill="#94a3b8">Total Commits</text>
     <line x1="142" y1="-4" x2="365" y2="-4" stroke="#1e3a5f" stroke-width="1" stroke-dasharray="2 5"/>
-    <text x="396" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13.5" fill="#e2e8f0">17</text>
+    <text x="396" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13.5" fill="#e2e8f0">19</text>
   </g>
   <g transform="translate(44, 202)">
     <text x="0" y="0" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" fill="#94a3b8">Total Stars</text>
@@ -82,25 +82,31 @@
   <g transform="translate(536, 148)">
     <text x="0" y="0" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" fill="#cbd5e1">Python</text>
     <rect x="92" y="-7" width="260" height="4" rx="2" fill="#0c213b"/>
-    <rect x="92" y="-7" width="104.3" height="4" rx="2" fill="#5eead4" opacity="0.88"/>
-    <text x="416" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94a3b8">40.1%</text>
+    <rect x="92" y="-7" width="88.1" height="4" rx="2" fill="#5eead4" opacity="0.88"/>
+    <text x="416" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94a3b8">33.9%</text>
   </g>
-  <g transform="translate(536, 177)">
+  <g transform="translate(536, 172)">
     <text x="0" y="0" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" fill="#cbd5e1">Java</text>
     <rect x="92" y="-7" width="260" height="4" rx="2" fill="#0c213b"/>
-    <rect x="92" y="-7" width="97.3" height="4" rx="2" fill="#38bdf8" opacity="0.88"/>
-    <text x="416" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94a3b8">37.4%</text>
+    <rect x="92" y="-7" width="82.2" height="4" rx="2" fill="#38bdf8" opacity="0.88"/>
+    <text x="416" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94a3b8">31.6%</text>
   </g>
-  <g transform="translate(536, 206)">
+  <g transform="translate(536, 196)">
     <text x="0" y="0" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" fill="#cbd5e1">C</text>
     <rect x="92" y="-7" width="260" height="4" rx="2" fill="#0c213b"/>
-    <rect x="92" y="-7" width="57.4" height="4" rx="2" fill="#86efac" opacity="0.88"/>
-    <text x="416" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94a3b8">22.1%</text>
+    <rect x="92" y="-7" width="48.5" height="4" rx="2" fill="#86efac" opacity="0.88"/>
+    <text x="416" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94a3b8">18.6%</text>
   </g>
-  <g transform="translate(536, 235)">
+  <g transform="translate(536, 220)">
+    <text x="0" y="0" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" fill="#cbd5e1">C++</text>
+    <rect x="92" y="-7" width="260" height="4" rx="2" fill="#0c213b"/>
+    <rect x="92" y="-7" width="40.4" height="4" rx="2" fill="#fbcfe8" opacity="0.88"/>
+    <text x="416" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94a3b8">15.5%</text>
+  </g>
+  <g transform="translate(536, 244)">
     <text x="0" y="0" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" fill="#cbd5e1">Makefile</text>
     <rect x="92" y="-7" width="260" height="4" rx="2" fill="#0c213b"/>
-    <rect x="92" y="-7" width="4.0" height="4" rx="2" fill="#fbcfe8" opacity="0.88"/>
-    <text x="416" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94a3b8">0.4%</text>
+    <rect x="92" y="-7" width="4.0" height="4" rx="2" fill="#fde047" opacity="0.88"/>
+    <text x="416" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#94a3b8">0.3%</text>
   </g>
 </svg>
