@@ -204,7 +204,7 @@ def main() -> None:
     out_dir = pathlib.Path("koi")
     out_dir.mkdir(parents=True, exist_ok=True)
     svg = build_svg(stars, commits, prs, issues, repo_count, sorted_langs)
-    (out_dir / "pond-ledger-mono.svg").write_text(svg, encoding="utf-8")
+    (out_dir / "pond-ledger-v2.svg").write_text(svg, encoding="utf-8")
 
 
 if __name__ == "__main__":
