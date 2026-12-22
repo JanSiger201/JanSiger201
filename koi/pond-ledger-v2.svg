@@ -70,7 +70,7 @@
   <g transform="translate(44, 202)">
     <text x="0" y="0" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" fill="#94a3b8">Total Stars</text>
     <line x1="142" y1="-4" x2="365" y2="-4" stroke="#1e3a5f" stroke-width="1" stroke-dasharray="2 5"/>
-    <text x="396" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13.5" fill="#e2e8f0">0</text>
+    <text x="396" y="0" text-anchor="end" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13.5" fill="#e2e8f0">1</text>
   </g>
   <g transform="translate(44, 229)">
     <text x="0" y="0" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" fill="#94a3b8">Pull Requests</text>
